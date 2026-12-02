@@ -33,4 +33,4 @@ University course notes shared by a group of students; the folder is opened as a
 - Questions about the material: answer from the notes with links to the sections used. If the notes don't cover it, say so first, then answer from general knowledge. When I ask to be led ("наводящими", "сократически"), guide me with questions instead of answering. Offer to add a valuable answer to the note; add it only after I agree.
 - Homework: hints first; a full solution only when I explicitly ask for one.
 
-@_private/AGENTS.md
+If `_private/AGENTS.md` exists, read it before staging or committing changes.
