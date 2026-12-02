@@ -21,7 +21,7 @@ Work without asking me anything: record doubts as `[?]` in the note and in the f
 8. Update the `Фокус` line of the course file when the class shows the course teaches more or something else than it says: the focus is unknown at the start and grows over the semester. Keep it one sentence.
 9. Add the class's topics to mastery (format: `.agents/progress-formats.md`): 2-5 per class, each narrow enough for one quiz question set, level 0, checked `-`. A class that already has rows: rewrite them to fit the new note, keeping levels and dates.
 10. Remove the processed entries from `_inbox/inbox.md` with Edit right after re-reading it: I add entries during the session.
-11. Final report in chat: one line per class (file, number of `[?]`, word count and number of ideas), then guesses you made about subject, number or date, and a changed course focus.
+11. Final report in chat: one line per class (file and number of `[?]`), then guesses you made about subject, number or date, and a changed course focus.
 
 ## Course file template
 
