@@ -28,10 +28,9 @@ The note is what I read instead of the slides and the recording, and the base I 
 ## Structure
 
 - Before writing, name the 3-6 main ideas of the class: claims about the subject with their reason, not topic titles. Sections follow these ideas, not slide boundaries or the order of talk.
-- A section opens with 1-2 sentences: the idea and why it holds. Then its support (a code block, a table, a definition), then a few remarks on that support.
+- Choose the shape of each section independently. Start with the claim when it explains what follows, or directly with the material the reader needs to understand.
 - A fact or rule goes into the section of the idea it serves; one that serves none goes to Пропущено, not into a catch-all section like "Основы", "Правила" or "Разное".
 - A term is defined at its first use in the note, not in a later section.
-- When a section has no idea to state (a run of separate terms each with its code, a comparison the table says in full, a list from a slide), start with the support itself. An opening sentence that only restates the heading, or unrelated facts glued into a paragraph, is worse than no opening.
 - Size the note by how many ideas the class has, not by the length of the transcript: about 100-150 words of text per idea, code blocks not counted, so a class with 3 ideas gives about 400 words. 800 words is a hard limit, not a size to fill.
 - End with a collapsed callout listing what was cut:
   ```markdown
@@ -45,7 +44,7 @@ The note is what I read instead of the slides and the recording, and the base I 
 - A config, manifest, command, query, log line, API call, etc.: a code block with short comments instead of a description in words.
 - Right and wrong variants of the same code: one code block with a comment per variant, not a table describing them in words.
 - Where the class had no code but the idea needs some, my own example is fine, with one line per note saying some code is mine.
-- Things compared by the same attributes, or many items of one kind: a table; remarks go below as short bullets keyed to the row; an item that gets a row gets no separate line repeating it.
+- Make the relationship you are teaching visible in the layout. For example, a timeline can show when two operations overlap, and a table can show how the same choice behaves under different conditions. Use another form when it conveys the relationship more clearly. In a comparison table, give each distinct question its own column.
 - A term worth recalling: its own line `**Термин** - одна фраза`. A problem, a cause or a position is not a term. Bold only terms being defined.
 - A paragraph makes one point in 1-2 sentences; a third sentence usually is a second point or a detail to cut.
 - A remark: a bullet with one fact, about 100 characters; two facts joined by `;` become two bullets or a sentence.
@@ -56,7 +55,7 @@ The note is what I read instead of the slides and the recording, and the base I 
 - In text, a verb carries the claim: no arrow or lone bold word in its place.
 - No officialese: "является", "осуществляется", "обеспечивает", "в рамках", etc.
 - Wikilinks wherever a concept from another note is used, in this subject or another one, `_archive/` included.
-- Citations: one where a section starts, plus one per definition and per paragraph that draws on another moment of a timestamped recording. Bullets carry none: a fact that needs a citation of its own becomes a paragraph.
+- Citations: one where a section starts, plus one per definition and per paragraph that draws on another moment of a timestamped recording. Put a shared timestamp in the sentence introducing a list or table. When an item comes from a different moment, cite that item directly.
 
 ## Check
 
@@ -65,10 +64,8 @@ After writing, revise the note in place:
 - Compare each claim of the teacher about how a technology behaves with its documentation; a mismatch goes by the rule in AGENTS.md.
 - Ask of every fact whether it helps explain something in `Фокус`, else move it to Пропущено.
 - Count the words of its text without frontmatter, code blocks and citations with a quick script; while over the size its ideas justify, cut the lines I'd miss least when revising for the exam.
-- Every section that has an idea opens with it.
 - A list longer than about 8 bullets is split by the ideas it serves or partly cut.
 - No bullet carries two facts.
-- Find bullets with citations: `grep -nE '^\s*- .*(\?t=[0-9]|#page=|-transcript\|)' <note>`. Drop a citation when the section's own citation already leads to that part of the source; otherwise turn the bullet into a paragraph that keeps it.
 - Fix every line that lacks a subject or verb it needs, uses an arrow or a lone bold word instead of a verb, or breaks case or agreement.
 
 ## Examples
