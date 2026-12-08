@@ -35,17 +35,29 @@ catch (OperationCanceledException)
 }
 ```
 
-Для задачи, созданной через `new Task`, исключение `OperationCanceledException` с тем же отменённым токеном даёт статус `Canceled`. Если токен передали только в тело задачи и он выбросил исключение, статус будет `Faulted`. ([17:34](https://kontur.ktalk.ru/recordings/olHcHzOH54VWA4REAQM8?t=1054))
+### Отмена задачи и отмена ожидания
 
-По лектору, в примере с `Wait(token)` наружу вышло исходное исключение задачи благодаря совпадению токенов. ([19:52](https://kontur.ktalk.ru/recordings/olHcHzOH54VWA4REAQM8?t=1192))
+В примере выше один токен передан конструктору `Task` и проверяется внутри делегата. Если делегат успел запуститься, `ThrowIfCancellationRequested()` бросит исключение с токеном, который задача узнает как свой. ([17:34](https://kontur.ktalk.ru/recordings/olHcHzOH54VWA4REAQM8?t=1054))
 
-`Wait(token)` бросает `OperationCanceledException` при отмене самого ожидания, а об отмене задачи `Wait()` сообщает через `AggregateException` с вложенным `TaskCanceledException`. (вне конспекта, [Task.Wait](https://learn.microsoft.com/en-us/dotnet/api/system.threading.tasks.task.wait?view=net-8.0))
+| Куда передан отменённый токен | Что прерывается                                    | Статус задачи                  | Что увидит вызывающий                                                                            |
+| ----------------------------- | -------------------------------------------------- | ------------------------------ | ------------------------------------------------------------------------------------------------ |
+| В конструктор и в тело задачи | Тело бросило исключение со своим токеном           | `Canceled`                     | `await` сообщает об отмене. У `Wait()` внутри `AggregateException` будет `TaskCanceledException` |
+| Только в тело задачи          | Тело бросило исключение с чужим для задачи токеном | `Faulted`                      | У `Wait()` внутри `AggregateException` будет исходное `OperationCanceledException`               |
+| Только в `Wait(token)`        | Прервано ожидание ещё работающей задачи            | Задача может продолжать работу | Сам вызов `Wait(token)` бросает `OperationCanceledException`                                     |
+
+По лектору, в демонстрации `Wait(token)` вернул исходное исключение задачи благодаря совпадению токенов. ([19:52](https://kontur.ktalk.ru/recordings/olHcHzOH54VWA4REAQM8?t=1192))
+
+По документации у ожидания собственный сигнал отмены. Если он прервал ожидание, по одному исключению из `Wait(token)` нельзя определить, завершилась ли сама задача (вне конспекта). [Task.Wait](https://learn.microsoft.com/en-us/dotnet/api/system.threading.tasks.task.wait?view=net-8.0), [отмена задач](https://learn.microsoft.com/en-us/dotnet/standard/parallel-programming/task-cancellation)
+
+### Где проверять токен
 
 Проверять токен стоит в долгих операциях: через несколько итераций вычисления или внутри библиотечного вызова, которому передали токен. После частичной записи реши, можно ли оставить данные в таком виде, нужно ли откатить изменения или закончить запись. ([22:30](https://kontur.ktalk.ru/recordings/olHcHzOH54VWA4REAQM8?t=1350), [24:26](https://kontur.ktalk.ru/recordings/olHcHzOH54VWA4REAQM8?t=1466), [27:46](https://kontur.ktalk.ru/recordings/olHcHzOH54VWA4REAQM8?t=1666))
 
 По лектору, клиентский токен передаётся по сети, и сервер берёт его из запроса. ([29:04](https://kontur.ktalk.ru/recordings/olHcHzOH54VWA4REAQM8?t=1744))
 
 В ASP.NET Core свойство `HttpContext.RequestAborted` даёт серверный токен, который сигнализирует о прерывании запроса клиентом или сервером. (вне конспекта, [HttpContext](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/use-http-context#requestaborted))
+
+### Таймаут и несколько источников отмены
 
 Таймаут сам подаёт сигнал отмены. Связанный токен срабатывает при отмене любого исходного. ([34:05](https://kontur.ktalk.ru/recordings/olHcHzOH54VWA4REAQM8?t=2045), [35:32](https://kontur.ktalk.ru/recordings/olHcHzOH54VWA4REAQM8?t=2132))
 
