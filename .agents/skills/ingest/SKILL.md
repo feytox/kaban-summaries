@@ -4,8 +4,8 @@ description: Turn materials of a class into a note the same way ingest-fast does
 argument-hint: "[subject, class, files]"
 ---
 
-Follow `.agents/skills/ingest-fast/SKILL.md` and write the note the same way, with `ingest: full`. The one difference: resolve doubts with me instead of only reporting them.
+For a new class, follow `.agents/skills/ingest-fast/SKILL.md` with `ingest: full`, resolving doubts with me instead of only reporting them. For an existing fast note, use the revision path below.
 
 - After writing, ask me about the `[?]` places in one message. I usually answer from the recording or slides: write my answers in as lecture facts with a citation to that moment. Mark `(со слов)` only what I say I recall from memory; leave `[?]` where I don't know either.
-- A fast note: re-read its `raw/` sources, fix the note against them, then ask about its `[?]` the same way. Keep anything written by hand.
+- A fast note: work from that note and its `raw/` sources (skip `_inbox/` sweep and renumbering), keep hand edits, update course/mastery only where changed, ask about `[?]` the same way, and set frontmatter `ingest: full`.
 - At the end offer `retell` for this class; don't push it.

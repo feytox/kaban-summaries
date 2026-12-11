@@ -16,7 +16,7 @@ University course notes shared by a group of students; the folder is opened as a
 
 - Every file in a subject, `raw/` included, is named with the slug prefix: wikilinks resolve by file name across the whole vault, and every subject has its own L03. No `# ^ [ ] |` in file names.
 - Nested list items are indented with a tab, not spaces: Obsidian renders space indents too narrow.
-- Internal links are wikilinks. Cite sources inline right after the paragraph or formula they support: `([[algo-L03-slides.pdf#page=12|с. 12]])` for files. For a recording whose URL supports timestamps, link the recording at that moment, e.g. Толк (`*.ktalk.ru`) with `?t=<seconds>`: `([12:40](https://kontur.ktalk.ru/recordings/<id>?t=760))`, Google Drive (`drive.google.com/file/d/<id>/view`) with `?t=<m>m<s>s`; otherwise the transcript: `([[algo-L03-transcript|12:40]])`. When the class has a timestamped recording, cite only the recording: links to slides or code files clutter the note and I don't open them.
+- Internal links are wikilinks. Citation formats: `([[algo-L03-slides.pdf#page=12|с. 12]])` for files; recording timestamps for Толк (`*.ktalk.ru`) with `?t=<seconds>`: `([12:40](https://kontur.ktalk.ru/recordings/<id>?t=760))` and Google Drive (`drive.google.com/file/d/<id>/view`) with `?t=<m>m<s>s`; otherwise the transcript: `([[algo-L03-transcript|12:40]])`. When the class has a timestamped recording, cite only the recording: links to slides or code files clutter the note and I don't open them. In class notes, follow the citation placement rules in `.agents/skills/ingest-fast/note.md`.
 - Note frontmatter:
   ```yaml
   date: 2026-10-21      # date of the class, if known
@@ -33,4 +33,4 @@ University course notes shared by a group of students; the folder is opened as a
 - Questions about the material: answer from the notes with links to the sections used. If the notes don't cover it, say so first, then answer from general knowledge. When I ask to be led ("наводящими", "сократически"), guide me with questions instead of answering. Offer to add a valuable answer to the note; add it only after I agree.
 - Homework: hints first; a full solution only when I explicitly ask for one.
 
-If `_private/AGENTS.md` exists, read it before staging or committing changes.
+If `_private/AGENTS.md` exists, read it at the start of any task that edits files: it holds personal commit and workspace rules.
