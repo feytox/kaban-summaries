@@ -12,7 +12,7 @@ Work without asking me anything: mark unresolved doubts as `[?]` in the note and
 4. Put each input into the subject's `raw/` using the class's real identifier (`L03`, `P10`, `HW2`, or topic if unnumbered) as `<slug>-<class>-<kind>.<ext>` (`transcript`, `slides`, `handout`, `text`, etc.):
 	- move files from `_inbox/` (except `_inbox/inbox.md`), copy files from elsewhere; reuse an identical file already in `raw/`, and give distinct files of the same kind distinct names;
 	- pasted text, transcripts and other plain text get `.md`, so citations to them open in Obsidian;
-	- URLs go into the note's `links`; don't try to fetch videos;
+	- non-video URLs (online slides, articles): fetch readable text into `raw/<slug>-<class>-<kind>.md` when accessible (leave untouched if blocked or dynamic SPA), and put all input URLs into the note's `links`; don't try to fetch videos;
 	- a Толк recording (`https://<host>.ktalk.ru/recordings/<id>`) without a transcript among the inputs: download it with `curl -fsS 'https://<host>.ktalk.ru/api/recordings/<id>/transcript/file?type=Text'` (no login needed) via a temp file and save to `raw/<slug>-<class>-transcript.md` only if valid readable text is returned; on failure use other class sources or leave the class in inbox if none remain.
 5. Process classes one at a time: read the class's sources in full (chunk long PDFs if your file-reading tool caps pages per call), write its note, then move to the next.
 6. Write the note in `notes/` under the `AGENTS.md` naming pattern with frontmatter `ingest: fast` by `note.md` in this folder; read it before the first note.
@@ -21,7 +21,7 @@ Work without asking me anything: mark unresolved doubts as `[?]` in the note and
 8. Ensure `Фокус` in `<slug>-course.md` is filled (replace a missing or placeholder line with `[?]` and report it) and update it when the class shows the course teaches more or something else. Keep it one sentence.
 9. Add the class's topics to mastery (format: `.agents/progress-formats.md`): 2-5 per class, each narrow enough for one quiz question set, level 0, checked `-`. When updating existing rows, keep levels and dates for unchanged or renamed topics, and set level 0 with `-` for genuinely new ones.
 10. Re-read `_inbox/inbox.md` if it exists right before editing it in place, and remove only entries completed in this run: I add entries during the session.
-11. Final report in chat: one line per class (file and number of `[?]`), then guesses you made about subject, number or date, and a changed course focus.
+11. Final report in chat: one line per class (file and number of `[?]`), then guesses you made about subject, number or date, unfetched non-video URLs, and a changed course focus.
 
 ## Course file template
 
