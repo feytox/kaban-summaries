@@ -13,6 +13,6 @@ The sheet is read instead of the notes: state the material in it and link a note
 
 When the course file describes the test format, shape the sheet to it, e.g. definitions in the length of the answer field.
 
-Write as in the Form section of `.agents/skills/ingest-fast/note.md` and keep the content rules of AGENTS.md (по лектору, вне конспекта). Aim for about half the text of the notes covered.
+Write as in the Form section of `.agents/skills/ingest-fast/note.md` and keep the content rules of AGENTS.md (по лектору, вне конспекта). Keep length proportional to the mastery levels above, avoiding padding on level 3 topics.
 
 Save it where I say as `<slug>-cheatsheet-<scope>.md` (scope like `L06-L07`), replacing an older sheet of the same scope there; ask if I didn't say where. Don't commit it: it is a snapshot that goes stale with the next quiz.
