@@ -23,14 +23,14 @@ links:
 
 ([21:40](https://drive.google.com/file/d/1xjumD3HXVFcw_qsdi4eGqglLI7u1QWWy/view?t=1300))
 
-| Компонент          | Где           | Роль                                                |
-| ------------------ | ------------- | --------------------------------------------------- |
-| etcd               | control plane | key-value хранилище всего состояния кластера        |
-| API server         | control plane | единственный вход в кластер, только он пишет в etcd |
-| Controller manager | control plane | контроллеры приводят объекты к манифестам           |
-| Scheduler          | control plane | выбирает ноду для нового пода                       |
-| kubelet            | каждая нода   | запускает контейнеры подов через CRI                |
-| kube-proxy         | каждая нода   | сетевые правила (iptables, IPVS) для Service        |
+| Компонент          | Где                        | Роль                                                |
+| ------------------ | -------------------------- | --------------------------------------------------- |
+| etcd               | control plane              | key-value хранилище всего состояния кластера        |
+| API server         | control plane              | единственный вход в кластер, только он пишет в etcd |
+| Controller manager | control plane              | контроллеры приводят объекты к манифестам           |
+| Scheduler          | control plane              | выбирает ноду для нового пода                       |
+| kubelet            | data plane (каждая нода)   | запускает контейнеры подов через CRI                |
+| kube-proxy         | data plane (каждая нода)   | сетевые правила (iptables, IPVS) для Service        |
 
 - все компоненты, кроме etcd, stateless, поэтому их можно перезапускать и масштабировать
 - контроллер - **control loop**: сверяет реальное состояние с желаемым постоянно, а не только при `apply` ([26:09](https://drive.google.com/file/d/1xjumD3HXVFcw_qsdi4eGqglLI7u1QWWy/view?t=1569))
