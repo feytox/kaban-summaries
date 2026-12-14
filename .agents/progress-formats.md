@@ -20,16 +20,6 @@
 - Почему ошибся: ...
 ```
 
-Confidence and cause are optional: if confidence was skipped, write `- Мой ответ: ...`; add `Почему ошибся` only when a reason was given or established.
+Confidence and cause are optional: if confidence was skipped, write `- Мой ответ: ...`; add `Почему ошибся` only when a reason was given or established. Add `- Контекст: ДЗ` (or another scope) for mistakes tied to a specific homework or project so ticket-scoped quiz and cheatsheet skip them.
 
 When I later answer the same point correctly, add `- Закрыто: <date>` to the entry.
-
-`<slug>-retell.md` is a log of retellings, newest entry first:
-
-```markdown
-### 2026-10-21 - [[algo-L03-хеш-таблицы]]    # or [[algo-T07]] for an exam ticket
-<my text verbatim>
-
-Пробелы:
-- ...
-```

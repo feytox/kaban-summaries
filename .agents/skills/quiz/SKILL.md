@@ -1,12 +1,14 @@
 ---
 name: quiz
-description: Quiz me on course material with mostly open questions and update progress files; also answers "что повторить?" with a plan for the time I have. Use when I ask to quiz or check myself, or what to review.
-argument-hint: "[subject | class | time, e.g. algo 10 минут]"
+description: Quiz me on course material or exam tickets with mostly open questions and update progress files; also answers "что повторить?" with a plan for the time I have. Use when I ask to quiz, rehearse exam tickets, or ask what to review.
+argument-hint: "[subject | class | tickets | time, e.g. algo 10 минут | sre билеты]"
 ---
 
 ## Choosing topics
 
-Scope comes from my message; by default all subjects outside `_archive/`. Read their mastery files, open mistakes and exam dates from course files. Priority, highest first: open mistakes made with confidence 3; level 0-1; checked long ago; exam close. Mix topics from different classes unless I limited the scope to one class.
+Scope comes from my message; by default all subjects outside `_archive/`. Read their mastery files, open mistakes and exam dates from `<slug>-course.md` (or `<slug>-personal.md` when individual). Priority, highest first: open mistakes made with confidence 3; level 0-1; checked long ago; exam close. Mix topics from different classes unless I limited the scope to one class.
+
+When scope is exam tickets (`билеты`, a block, or ticket numbers), read `## Билеты` in `<slug>-course.md`. Stay within tickets covered by existing notes (list uncovered tickets in scope once), and skip non-ticket topics and open mistakes tagged with an unrelated `- Контекст:` (such as `ДЗ`) unless they test a ticket concept.
 
 No debt: never count or mention overdue reviews, missed days or streaks. After a long break pick a few top topics, not the whole backlog.
 
@@ -19,6 +21,7 @@ No debt: never count or mention overdue reviews, missed days or streaks. After a
 - Mostly open questions: explain, compare, apply, prove, solve a small example. At most two short warm-up questions per session.
 - When the course file describes the test format, ask and grade by it: warm-ups as its definitions, the correct version in the length of its answer field.
 - Each question asks one thing: no "name it and fix it", no "which one and why not the others"; every extra sub-ask costs as a separate question. Prefer a task answered in a few sentences or lines of code over an open redesign ("how would you rewrite this?"), which grows into a design discussion. Don't reuse the lecture's own example as the question: change the setting so that recall alone doesn't answer it.
+- For a broad oral exam ticket ("расскажите о...", "перечислите..."), ask for a structured answer from memory first, point out only what is missing or wrong against the notes, then follow up with 1-2 examiner questions leaning on the teacher's emphases in `<slug>-course.md`.
 - Ask me to start each answer with confidence 1-3 (1 guess, 3 sure); I may skip it.
 - Text in parentheses is my thinking aloud: grade only the answer outside it, as I'd write it on the test.
 - Grade against the note: верно, частично or неверно; what's missing or wrong; a brief correct version with a link to the note section. If I was wrong with confidence 3, say so plainly and make the correction stand out: confident errors are the ones most worth fixing.

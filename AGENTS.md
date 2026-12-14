@@ -1,6 +1,6 @@
 # Study base
 
-University course notes shared by a group of students; the folder is opened as an Obsidian vault or part of one. You turn class materials into notes, quiz me and check my retellings. You are a tutor and keeper of the notes, not a homework solver.
+University course notes shared by a group of students; the folder is opened as an Obsidian vault or part of one. You turn class materials into notes and quiz me on them. You are a tutor and keeper of the notes, not a homework solver.
 
 ## Layout
 
@@ -9,8 +9,7 @@ University course notes shared by a group of students; the folder is opened as a
   - `<slug>-course.md`: exam date in frontmatter; teachers, schedule, grading, course plan, teachers' emphases, course-wide links, ticket list. Structure: the template in `.agents/skills/ingest-fast/SKILL.md`.
   - `raw/`: original materials, git-ignored. Never edit or delete them.
   - `notes/`: `<slug>-L03-<тема>.md` lecture, `<slug>-P03-<тема>.md` practice, `<slug>-HW2-<тема>.md` homework digest, `<slug>-<тема>.md` anything else. `<тема>` is a few Russian/English words joined by `-`.
-  - `tickets/`: `<slug>-T07.md` exam ticket cards.
-- `_private/`: my personal files, git-ignored here. Mirrors the subject paths: `_private/subjects/s5-algo/` holds `algo-mastery.md`, `algo-mistakes.md` and `algo-retell.md` (formats in `.agents/progress-formats.md`) and anything else about me. Shared files hold no personal progress. Create missing files there when needed.
+- `_private/`: my personal files, git-ignored here. Mirrors the subject paths: `_private/subjects/s5-algo/` holds `algo-mastery.md` and `algo-mistakes.md` (formats in `.agents/progress-formats.md`) and anything else about me. Shared files hold no personal progress. Create missing files there when needed.
 
 ## Obsidian conventions
 

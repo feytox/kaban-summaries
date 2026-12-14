@@ -1,6 +1,6 @@
 # Class note
 
-The note is what I read instead of the slides and the recording, and the base I memorize from in quiz and retell. It explains how the subject works and why, in a few connected ideas; it is not a transcript digest.
+The note is what I read instead of the slides and the recording, and the base I memorize from in quiz. It explains how the subject works and why, in a few connected ideas; it is not a transcript digest.
 
 ## Selection
 
