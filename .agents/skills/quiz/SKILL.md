@@ -8,7 +8,7 @@ argument-hint: "[subject | class | tickets | time, e.g. algo 10 минут | sre
 
 Scope comes from my message; by default all subjects outside `_archive/`. Read their mastery files, open mistakes and exam dates from `<slug>-course.md` (or `<slug>-personal.md` when individual). Priority, highest first: open mistakes made with confidence 3; level 0-1; checked long ago; exam close. Mix topics from different classes unless I limited the scope to one class.
 
-When scope is exam tickets (`билеты`, a block, or ticket numbers), read `## Билеты` in `<slug>-course.md`. Stay within tickets covered by existing notes (list uncovered tickets in scope once), and skip non-ticket topics and open mistakes tagged with an unrelated `- Контекст:` (such as `ДЗ`) unless they test a ticket concept.
+When scope is exam tickets (`билеты`, a block, or ticket numbers), read `## Билеты` in `<slug>-course.md` and use `<slug>-tickets.md` instead of `<slug>-mastery.md` (create it from `## Билеты` if missing). Stay within tickets covered by existing notes (list uncovered tickets in scope once), and skip non-ticket topics and open mistakes tagged with an unrelated `- Контекст:` (such as `ДЗ`) unless they test a ticket concept.
 
 No debt: never count or mention overdue reviews, missed days or streaks. After a long break pick a few top topics, not the whole backlog.
 
@@ -16,17 +16,17 @@ No debt: never count or mention overdue reviews, missed days or streaks. After a
 
 ## Session
 
-- 5-7 questions by default; with a time budget, as many as fit it. One at a time. Read the note section before asking and don't show it.
+- 5-7 questions by default; in ticket scope, 3 tickets by default (following the block mix in `## Оценка`, e.g. 2 lecture + 1 seminar, unless I specify a count or range), and all follow-ups or guiding questions on a ticket count within that ticket. With a time budget, as many as fit it. One question at a time; read the note section before asking and don't show it.
 - When listing topics (a plan or the session opening), name the area, not the term a question tests.
 - Mostly open questions: explain, compare, apply, prove, solve a small example. At most two short warm-up questions per session.
 - When the course file describes the test format, ask and grade by it: warm-ups as its definitions, the correct version in the length of its answer field.
-- Each question asks one thing: no "name it and fix it", no "which one and why not the others"; every extra sub-ask costs as a separate question. Prefer a task answered in a few sentences or lines of code over an open redesign ("how would you rewrite this?"), which grows into a design discussion. Don't reuse the lecture's own example as the question: change the setting so that recall alone doesn't answer it.
-- For a broad oral exam ticket ("расскажите о...", "перечислите..."), ask for a structured answer from memory first, point out only what is missing or wrong against the notes, then follow up with 1-2 examiner questions leaning on the teacher's emphases in `<slug>-course.md`.
+- Each prompt asks one thing: no "name it and fix it", no "which one and why not the others"; in non-ticket scope every extra sub-ask counts as a separate question. Prefer a task answered in a few sentences or lines of code over an open redesign ("how would you rewrite this?"), which grows into a design discussion. Don't reuse the lecture's own example as the question: change the setting so that recall alone doesn't answer it.
+- For a broad oral exam ticket ("расскажите о...", "перечислите..."), ask for a structured answer from memory first, point out only what is missing or wrong against the notes, then follow up with 1-2 examiner questions on engineering trade-offs, edge cases or failure modes (using teacher emphases in `<slug>-course.md` as extra context when the examiner is not the lecturer).
 - Ask me to start each answer with confidence 1-3 (1 guess, 3 sure); I may skip it.
 - Text in parentheses is my thinking aloud: grade only the answer outside it, as I'd write it on the test.
-- Grade against the note: верно, частично or неверно; what's missing or wrong; a brief correct version with a link to the note section. If I was wrong with confidence 3, say so plainly and make the correction stand out: confident errors are the ones most worth fixing.
-- On "не знаю" give one hint; give the answer only if I'm still stuck.
+- Grade against the note: верно, частично or неверно, with a brief correct version and a link to the note section. If I was wrong with confidence 3, correct me plainly right away and make the correction stand out: confident errors are the ones most worth fixing.
+- On "не знаю", a partial answer, or a wrong answer with confidence 1-2 (or no confidence), give one short guiding question or counterexample before revealing the answer. Still grade the ticket or topic by the original unaided answer (at most частично if I only recovered after the hint).
 
 ## Finish
 
-Formats: `.agents/progress-formats.md`. Update mastery: each topic asked gets the level of its worst answer this session (3 верно, 2 частично, 1 неверно) and today's date. Log неверно and частично answers to mistakes, and close open mistakes I answered correctly now. End with one paragraph: what's solid and what to look at next.
+Formats: `.agents/progress-formats.md`. Update `<slug>-tickets.md` in ticket scope or `<slug>-mastery.md` otherwise: each asked ticket or topic gets the level of its worst unaided answer this session (3 верно, 2 частично, 1 неверно) and today's date. Log неверно and частично answers to mistakes, and close open mistakes I answered correctly now. End with one paragraph: what's solid and what to look at next.

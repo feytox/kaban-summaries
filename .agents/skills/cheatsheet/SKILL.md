@@ -6,7 +6,7 @@ argument-hint: "[subject and classes or tickets, where to save, e.g. mtap L06-L0
 
 Read the notes in scope, their topics in mastery, the mistakes log (formats: `.agents/progress-formats.md`) and the test or exam format in the course file.
 
-When scope is exam tickets (`билеты`, a block, or ticket numbers), read `## Билеты` in `<slug>-course.md`. Include only material answering those tickets (weakest first, skipping non-ticket topics and mistakes tagged with an unrelated `- Контекст:` such as `ДЗ` unless they test a ticket concept), and list any tickets still lacking notes at the top.
+When scope is exam tickets (`билеты`, a block, or ticket numbers), read `## Билеты` in `<slug>-course.md` and use `<slug>-tickets.md` instead of `<slug>-mastery.md` when it exists. Include only material answering those tickets (weakest first, skipping non-ticket topics and mistakes tagged with an unrelated `- Контекст:` such as `ДЗ` unless they test a ticket concept), and list any tickets still lacking notes at the top.
 
 The sheet is read instead of the notes: state the material in it and link a note section only for details. It covers what I still need, weakest first:
 - open mistakes: the correct version and the trap that caught me
